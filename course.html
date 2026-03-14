@@ -1,0 +1,124 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title> University Website Design - Easy Tutorials</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
+    </head>
+    <body>
+        <section class="sub-header">
+            <nav>
+                <a href="index.html"><img src="images/logo.png.png"></a>
+                <div class="nav-links" id="navLinks">
+                    <i class="fa fa-times" onclick="hideMenu()" ></i>
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="course.html">COURSE</a></li>
+                        <li><a href="blog.html">BLOG</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                        
+                        
+                    </ul>
+
+                </div>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+            </nav>
+            <h1>Our Courses</h1>
+
+        </section>
+
+        <!-------- Course------->
+        <section class="course">
+            <h1>Course We Offer</h1>
+            <p>A wide range of career-focused programs designed for today's world.</p>
+
+            <div class="row">
+                <div class="course-col">
+                    <h3>Intermediate</h3>
+                    <p>Our Intermediate programs lay a strong academic foundation,
+                         helping students transition smoothly from school to higher education.
+                          We focus on critical thinking, communication, and core subject knowledge 
+                          to prepare students for university success.</p>
+
+                </div>
+                <div class="course-col">
+                    <h3>Degree</h3>
+                    <p>Our undergraduate degree programs combine academic excellence with practical learning.
+                         Designed to equip students with professional skills and global perspectives,
+                          our degrees open doors to innovation, leadership, and career readiness.</p>
+
+                </div>
+                <div class="course-col">
+                    <h3>Post Graduation</h3>
+                    <p>Our postgraduate programs offer advanced specialization and research-driven learning.
+                         Whether you're seeking to deepen expertise or lead in your field, we provide a 
+                         transformative academic experience focused on real-world impact and lifelong growth.</p>
+
+                </div>
+            </div>
+        </section>
+
+<!------- facilities ------>
+
+<section class="facilities">
+            <h1>Our Facilities</h1>
+            <p>Modern, tech-enabled spaces that support learning and innovation.</p>
+
+            <div class="row">
+                <div class="facilities-col">
+                    <img src="images/library.png.png">
+                    <h3>World Class Library</h3>
+                    <p>Our state-of-the-art library offers a rich collection of books, journals, 
+                        and digital resources to support research, learning, and academic growth.</p>
+                </div>
+            
+                <div class="facilities-col">
+                    <img src="images/basketball.png.png">
+                    <h3>Largest Play Ground</h3>
+                    <p>We provide the largest playground on campus, designed to
+                         encourage physical activity, team sports, and overall student wellness.</p>
+                </div>
+            
+                <div class="facilities-col">
+                    <img src="images/cafeteria.png.png">
+                    <h3>Tasty and Healthy Food</h3>
+                    <p>Our campus dining facilities serve a variety of delicious and 
+                        nutritious meals, ensuring students stay energized and focused throughout the day.</p>
+                </div>
+            </div>
+        
+
+        </section>
+        
+
+
+<!----- Footer----->
+
+        <section class="footer">
+            <h4>About Us</h4>
+            <p>Inspiring minds and shaping futures through world-class education.</p>
+            <div class="icons">
+                <i class="fab fa-facebook-f"></i>
+                 <i class="fab fa-instagram"></i>
+                  <i class="fab fa-twitter"></i>
+                   <i class="fab fa-linkedin-in"></i>
+            </div>
+            <p>Made with <i class="fa fa-heart-o"></i> Easy Tutorials</p>
+
+        </section>
+
+<!-----Javascript for Toggle Menu-------->
+
+        <script>
+            var navLinks=document.getElementById("navLinks");
+            function showMenu(){
+                navLinks.style.right="0";
+            }
+            function hideMenu(){
+                navLinks.style.right="-200px";
+            }
+        </script>
+
+    </body>
+</html>

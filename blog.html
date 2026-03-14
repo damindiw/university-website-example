@@ -1,0 +1,138 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title> University Website Design - Easy Tutorials</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
+    </head>
+    <body>
+        <section class="sub-header">
+            <nav>
+                <a href="index.html"><img src="images/logo.png.png"></a>
+                <div class="nav-links" id="navLinks">
+                    <i class="fa fa-times" onclick="hideMenu()" ></i>
+                    <ul>
+                       <li><a href="index.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="course.html">COURSE</a></li>
+                        <li><a href="blog.html">BLOG</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                        
+                        
+                    </ul>
+
+                </div>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+            </nav>
+            <h1>Our Certificate & Online Programs For 2025</h1>
+
+        </section>
+
+<!-------- blog page content ------>
+
+<section class="blog-content">
+    <div class="row">
+        <div class="blog-left">
+            <img src="images/certificate.png.jpg">
+            <h2>Our Certificate & Online Program For 2025</h2>
+            <p>Our 2025 certificate and online programs are designed to 
+                offer flexible, career-focused learning for students
+                 and professionals. Delivered by expert faculty through
+                  a dynamic virtual platform, these programs allow you to
+                   upgrade your skills, earn recognized certifications, 
+                   and learn at your own pace—anytime, anywhere.</p>
+                   <br>
+            <p>Our online programs are designed with flexibility
+                 and quality in mind. Whether you're a working professional
+                  or a full-time student, you can access expert instruction,
+                   interactive content, and real-world projects—all from the
+                    comfort of your home.</p>
+                    <br>
+            <p>From foundational certificates to advanced professional 
+                development, we offer programs that suit learners at every level.
+                 Whether you're starting out, switching careers, or aiming for
+                  promotion, our courses are built to help you succeed.</p>
+                    <br>
+            <p>Join a diverse online community of learners from across the world.
+                 Our digital platform connects you with peers, mentors, and resources
+                  that enrich your learning journey and prepare you for success in the
+                   global job market.</p>
+
+                <div class="comment-box">
+
+                    <h3>Leave a comment</h3>
+
+                    <form class="comment-form">
+                        <input type="text"  placeholder="Enter Name">
+                        <input type="email" placeholder="Enter Email">
+                        <textarea rows="5"  placeholder="Your comment">
+                        </textarea>   
+                        <button type="submit" class="hero-btn  red-btn">POST COMMENT</button>          
+                    </form>
+                </div>
+               </div>
+        <div class="blog-right">
+            <h3>Post Categories</h3>
+            <div>
+                <span>Business Analytics</span>
+                <span>21</span>
+                </div>
+            <div>
+            <span>Cyber Security</span>
+                <span>28</span></span>
+                </div>
+            <div>
+                <span>Software Engineer</span>
+                <span>15</span></span>
+                </div>
+            <div>
+                <span>Computer Science</span>
+                <span>34</span></span>
+                </div>
+            <div>
+                <span>Architecture Engineer</span>
+                <span>46</span></span>
+                </div>
+            <div>
+                <span>Nursing</span>
+                <span>12</span></span>
+                </div>
+            <div>
+                <span>Bio Medical</span>
+                <span>52</span></span>
+                </div>
+
+    </div>
+    </div>
+</section>
+
+       
+<!----- Footer----->
+
+        <section class="footer">
+            <h4>About Us</h4>
+            <p>Inspiring minds and shaping futures through world-class education.</p>
+            <div class="icons">
+                <i class="fab fa-facebook-f"></i>
+                 <i class="fab fa-instagram"></i>
+                  <i class="fab fa-twitter"></i>
+                   <i class="fab fa-linkedin-in"></i>
+            </div>
+            <p>Made with <i class="fa fa-heart-o"></i> Easy Tutorials</p>
+
+        </section>
+
+<!-----Javascript for Toggle Menu-------->
+
+        <script>
+            var navLinks=document.getElementById("navLinks");
+            function showMenu(){
+                navLinks.style.right="0";
+            }
+            function hideMenu(){
+                navLinks.style.right="-200px";
+            }
+        </script>
+
+    </body>
+</html>
